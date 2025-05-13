@@ -14,6 +14,8 @@ from app.api.routes import router as api_router
 from app.models.models import ErrorResponse
 from app.config.settings import settings  # Add this import
 
+import utils.transport
+import utils.session
 # Enhanced logging configuration with colors
 class ColorFormatter(logging.Formatter):
     grey = "\x1b[38;21m"
